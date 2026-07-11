@@ -1,5 +1,9 @@
 #  Power System Fault Detection and Classification using IBM Watson Studio
+## 🌐 Live Demo
 
+**Application:** [https://power-system-fault-detection.onrender.com](https://power-system-fault-detection.onrender.com)
+
+> The application is deployed on Render and uses an IBM Watson Machine Learning model hosted on IBM Cloud for real-time predictions.
 ## 📌 Overview
 
 Power System Fault Detection and Classification is a machine learning-based web application that predicts the type of fault occurring in a power distribution system using operational and environmental parameters.
