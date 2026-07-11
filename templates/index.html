@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power System Fault Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="theme-switch">
+        <span>🌙 Dark</span>
+        <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+        <span>☀ Light</span>
+
+    </div>
+
+    <h1>Power System Fault Detection</h1>
+    <p class="subtitle">AI Based Smart Fault Prediction System</p>
+
+    <div class="form-grid">
+
+        <div class="input-box">
+            <label>Fault ID</label>
+            <input type="text" id="faultId" placeholder="1">
+        </div>
+
+        <div class="input-box">
+            <label>Fault Location (Latitude, Longitude)</label>
+            <input type="text"
+                id="location"
+                placeholder="28.6139, 77.2090">
+        </div>
+
+        <div class="input-box">
+            <label>Voltage (V)</label>
+            <input type="number" id="voltage">
+        </div>
+
+        <div class="input-box">
+            <label>Current (A)</label>
+            <input type="number" id="current">
+        </div>
+
+        <div class="input-box">
+            <label>Power Load (MW)</label>
+            <input type="number" id="powerload">
+        </div>
+
+        <div class="input-box">
+            <label>Temperature (°C)</label>
+            <input type="number" id="temperature">
+        </div>
+
+        <div class="input-box">
+            <label>Wind Speed (km/h)</label>
+            <input type="number" id="windspeed">
+        </div>
+
+        <div class="input-box">
+            <label>Weather Condition</label>
+            <select id="weather">
+                <option>Sunny</option>
+                <option>Cloudy</option>
+                <option>Rainy</option>
+                <option>Storm</option>
+            </select>
+        </div>
+
+        <div class="input-box">
+            <label>Maintenance Status</label>
+            <select id="maintenance">
+                <option>Up-to-Date</option>
+                <option>Overdue</option>
+            </select>
+        </div>
+
+        <div class="input-box">
+            <label>Component Health</label>
+            <select id="health">
+                <option value="Good">Good</option>
+                <option value="Moderate">Moderate</option>
+                <option value="Poor">Poor</option>
+            </select>
+        </div>
+
+        <div class="input-box">
+            <label>Duration of Fault (hrs)</label>
+            <input type="number" id="duration">
+        </div>
+
+        <div class="input-box">
+            <label>Downtime (hrs)</label>
+            <input type="number" id="downtime">
+        </div>
+
+    </div>
+
+    <button id="predictBtn">Predict Fault</button>
+
+    <div class="result-card">
+
+        <h2>Prediction</h2>
+        <div class="prediction">
+            <span class="prediction-label">Predicted Fault:</span>
+            <span id="faultType">--</span>
+        </div>
+
+        <h3>Confidence Scores</h3>
+        <div class="confidence">
+            <div class="bar">
+                <div class="bar-header">
+                    <span id="label1">Line Breakage</span>
+                    <span id="score1">0%</span>
+                </div>
+
+                <div class="progress">
+                    <div id="bar1"></div>
+                </div>
+            </div>
+
+            <div class="bar">
+                <div class="bar-header">
+                    <span id="label2">Overheating</span>
+                    <span id="score2">0%</span>
+                </div>
+
+                <div class="progress">
+                    <div id="bar2"></div>
+                </div>
+            </div>
+
+            <div class="bar">
+                <div class="bar-header">
+                    <span id="label3">Transformer Failure</span>
+                    <span id="score3">0%</span>
+                </div>
+
+                <div class="progress">
+                    <div id="bar3"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
