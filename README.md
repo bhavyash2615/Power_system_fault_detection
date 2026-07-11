@@ -146,10 +146,9 @@ Power_system_fault_detection/
 │   └── index.html
 │
 ├── static/
-│   ├── style.css
-│   └── script.js
-│
-└── screenshots/
+    ├── style.css
+    └── script.js
+
 ```
 
 ---
@@ -263,6 +262,21 @@ Transformer Failure    45%
 
 ---
 
+## ☁ Deployment
+
+The complete application is deployed on **Render**.
+
+### Deployment Platform
+
+- Render (Frontend + Flask Backend)
+- IBM Watson Machine Learning (Model Hosting)
+
+### Live Application
+
+[https://Power-system-fault-detection.onrender.com](https://power-system-fault-detection.onrender.com)
+
+---
+
 # 🔗 IBM Watson Machine Learning API
 
 The backend communicates with IBM Cloud using:
@@ -300,11 +314,6 @@ Prediction
 
 Frontend
 ```
-
----
-
-# 📸 Screenshots
-
 
 ---
 
