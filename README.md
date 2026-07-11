@@ -129,7 +129,7 @@ The trained model predicts one of the following fault types:
 # 📁 Project Structure
 
 ```
-Power-System-Fault-Detection/
+Power_System_Fault_Detection/
 │
 ├── app.py
 ├── utils.py
